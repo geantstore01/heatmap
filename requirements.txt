@@ -1,0 +1,5 @@
+pandas<3
+numpy<2
+websockets
+pyqtgraph
+PyQt6
